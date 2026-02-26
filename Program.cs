@@ -1,12 +1,13 @@
-﻿using System;
+﻿using HomeWork4;
 
-namespace MyApp
+static void Main(string[] args)
 {
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello World!");
-        }
-    }
+    var life = new LifeSupportModule("Life Support", 10);
+    var science = new ScienceModule("Science Lab", 20);
+
+    life.Start();
+    life.PerformDiagnostics();
+
+    science.Start();
+    science.PerformDiagnostics();
 }
