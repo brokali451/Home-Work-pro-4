@@ -1,27 +1,12 @@
 ﻿using System;
 
-namespace HomeWork4
+namespace MyApp
 {
-    public abstract class StationModule
+    internal class Program
     {
-        private double _energyConsumption;
-
-        public string Name { get; init; }
-        public bool IsRunning { get; protected set; }
-
-        public StationModule(string name, double energyConsumption)
+        static void Main(string[] args)
         {
-            Name = name;
-            _energyConsumption = energyConsumption;
-            IsRunning = false;
-        }
-
-        public abstract void PerformDiagnostics();
-
-        public virtual void Start()
-        {
-            IsRunning = true;
-            Console.WriteLine($"{Name} module started.");
+            Console.WriteLine("Hello World!");
         }
     }
 }
